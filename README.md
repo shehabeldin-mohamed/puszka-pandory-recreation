@@ -7,9 +7,17 @@ A reverse-engineered recreation of a classic Polish text adventure, implemented 
 ## Quick Start
 
 *   Ensure **SWI-Prolog (version 10.0.2)** is installed.
-*   Load the game engine by consulting the source file in the SWI-Prolog environment (e.g., `?- consult('puszka_pandory.pl').`).
+*   From the repository root, start SWI-Prolog and load the game with `?- consult('src/main.pl').`
 *   Type `start.` into the console to launch the narrative intro and begin playing.
 *   If you trigger a death state or complete the mission, type `restart.` to seamlessly reset the entire world state without reloading the source file.
+
+## Running the Tests
+
+The tests in `tests.pl` play the game through its commands, including a full winning playthrough. GitHub Actions runs them on every push to `main`. To run them yourself, from the repository root:
+
+```sh
+swipl -g run_tests -t halt tests.pl
+```
 
 ## Reverse Engineering & Localization
 
