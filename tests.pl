@@ -117,6 +117,19 @@ test(crossing_with_the_detector_is_safe, [setup(new_game), true(Biome == minefie
     biome(X, Y, Biome),
     \+ dead.
 
+% The wire cutters are on the south shore, which must not be reachable by sea.
+test(coming_ashore_from_the_east_is_deadly, setup(new_game)) :-
+    play([s, s, s, s, s, s, s, s, s, s, e, e, s, s, swim(s)]),
+    i_am_at(10, 14),
+    says(swim(w), "You cannot swim that way."),
+    says(w, "YOU HAVE DIED").
+
+test(coming_ashore_from_the_west_is_deadly, setup(new_game)) :-
+    play([w, w, w, w, s, s, s, s, s, s, s, s, s, s, s, w, s, swim(s)]),
+    i_am_at(3, 14),
+    says(swim(e), "You cannot swim that way."),
+    says(e, "YOU HAVE DIED").
+
 :- end_tests(minefield).
 
 :- begin_tests(missile).

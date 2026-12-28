@@ -18,7 +18,7 @@ map_grid([
     [sea, beach, beach, meadow, meadow, meadow, rocks, rocks, rocks, forest, forest, beach, beach, sea, sea],
     [sea, sea, beach, meadow, meadow, meadow, meadow, rocks, rocks, rocks, beach, beach, sea, sea, sea],
     [sea, sea, sea, beach, minefield, minefield, minefield, minefield, minefield, minefield, beach, sea, sea, sea, sea],
-    [sea, sea, sea, sea, beach, beach, beach, beach, beach, beach, sea, sea, sea, sea, sea]
+    [sea, sea, sea, sea, minefield, beach, beach, beach, beach, minefield, sea, sea, sea, sea, sea]
 ]).
 
 % Dynamically look up the biome from the 2D grid using X and Y coordinates.

@@ -50,7 +50,7 @@ swipl -g run_tests -t halt tests.pl
 ## Advanced Mechanics & Puzzle Logic
 
 *   **Item-Gated Puzzle Chains** 
-    The primary win condition requires retrieving wire cutters located at coordinate (7, 14), which are blocked by a 6-tile minefield wall at row 13.
+    The primary win condition requires retrieving wire cutters located at coordinate (7, 14), on the south shore. The shore is closed off by a 6-tile minefield wall at row 13 and by a mined tile at each end, so it cannot be reached by sea either.
 *   **Hard Logic Gates** 
     The player must actively locate and equip a mine detector to survive crossing the minefield tile region.
 *   **Complex Interactions** 
